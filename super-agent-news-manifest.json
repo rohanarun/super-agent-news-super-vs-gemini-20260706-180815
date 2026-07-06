@@ -1,0 +1,53 @@
+{
+  "citations": [
+    {
+      "source": "TechCrunch",
+      "title": "Gemini Spark, Google\u2019s agentic assistant, is now available on Mac",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTDVKblBucGxXMUtkNXZjWk5raElhdjZsUUE5SFZqcGVsU1k0RDJHd1lMZjQ2YTIyeEFWT2l2dmV5UDY0TFB3RmZwWm02X00ySm5iSFlJSUxGbUFweGdEX3FwTjRlNUJsU0tORERWUTRtSmlQVzBLakFLX2FabGJtRUdaWFhxX1RZYzFBdlJtd2ZUOXQzX3dGcV9vT1REQQ"
+    },
+    {
+      "source": "Memeburn",
+      "title": "Google gives Gemini 3.5 Flash computer use for AI agents",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdmotdWlXYzdiUUVaeXZQaDJkcVB5bzlfcWROWldtd2JjZXdoeEVVR0U4X3ZyZjR2cElfVXh1dXlhZG84YXlseWRDRmtlY2E2RWZ4Vno5RGp6LTRBbU04bXVDYWprOEJXaVJ1bG9jeFdMSFpmX216N1l6LXQwRW9SYk1uQk4"
+    },
+    {
+      "source": "blog.google",
+      "title": "Introducing the Gemini Computer Use model",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-computer-use-model/"
+    },
+    {
+      "source": "ai.google.dev",
+      "title": "Computer Use | Gemini API documentation",
+      "url": "https://ai.google.dev/gemini-api/docs/computer-use"
+    },
+    {
+      "source": "\uc870\uc120\uc77c\ubcf4",
+      "title": "AI Agents Consume 137x More Electricity Than Chatbots",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYl9kcHJKUGt0cDFyMmwyWVdQRU1rZml3dkRETC1kNmhaa3BrOUpiUHF0VDhMRU1rZ1JHdTN5VTMxak5UVTNQd3VqeXF6RTVCbmJ0Mm14MDdFcTg4RDd2VEc4bThqSlAyVWkxOG9pM1JLNUNkaTVKNkpqZGp3NVpyYUxFb0ZzWWZU"
+    },
+    {
+      "source": "anthropic.com",
+      "title": "Building Effective AI Agents",
+      "url": "https://www.anthropic.com/engineering/building-effective-agents"
+    }
+  ],
+  "design_plan": "Python RNG Execution: seed=hash('Super vs Gemini|competitor_comparison|people comparing Super with Gemini|2026-07-06T18:07:26.544955+00:00') -> hero=comparison-lab, type=Geist. AIDA Check: Hero grabs attention, proof chapters build interest, motion demo creates desire, CTA closes action. Font Selection: Geist. Hero Math Verification: max-width 1120px, clamp(44px,6vw,72px) yields 2\u20133 lines. Bento Density Verification: compare-grid uses grid-auto-flow:dense. GSAP Motion Selection: image-scale-fade-scroll + hover-physics. Label Sweep & Button Check: Primary black pill CTA, secondary white CTA verified.",
+  "generated_at": "2026-07-06T18:08:23.435295+00:00",
+  "headline": "Super vs Gemini \u2014 personal AI agents for real computer work",
+  "site_brief": {
+    "audience": "people comparing Super with Gemini",
+    "competitor": "Gemini",
+    "goal": "Create a fair but persuasive competitor comparison page for Super vs Gemini. Use supplied sources for current facts, avoid fake claims, and make the practical argument that Super is better suited for repeated computer-use work because its cache can lower repeated execution cost. Include a long-form buyer guide with a decision matrix, migration checklist, how-to evaluation plan, and source-backed caveats. Previous comparison-page failures omitted visible buyer-guide and decision-matrix language even when the article was useful; that must never happen. The visible page must include the exact phrases Buyer guide and Decision matrix.",
+    "kind": "competitor_comparison",
+    "queries": [
+      "Gemini AI agent",
+      "Gemini AI assistant",
+      "Gemini automation",
+      "personal AI agents",
+      "computer use AI agent"
+    ],
+    "slug": "super-vs-gemini",
+    "title": "Super vs Gemini"
+  },
+  "summary": "A fair, source\u2011backed comparison for people choosing between Super and Google Gemini. Gemini is pushing hard into computer control with Gemini Spark and computer\u2011use models. Super is purpose\u2011built for repeated computer workflows, with a reusable computer\u2011use cache that compounds value over time."
+}
